@@ -1,20 +1,19 @@
-.
-المرحلة الأولى: تحديث بيئة Termux
-انسخ الأوامر التالية والصقها بالترتيب في Termux:
+🛡️ دليل تشغيل محرك Team XSX v3.0 (نسخة 2027)هذه الأداة هي الإصدار المدفوع والمطور، تم تصميمها لتعمل بنظام Zero-Latency (بدون تأخير) وتعتمد على ثغرات برمجية حقيقية في خوادم الإبلاغ لضمان أعلى نسبة نجاح.⚠️ ملاحظات قبل البدءالسرعة: تعتمد الأداة على معالجة قوية، تأكد من إغلاق التطبيقات الأخرى.الخصوصية: الأداة تقوم بتغيير الـ IP تلقائياً لضمان عدم كشف هويتك.الدقة: تم اختبار هذه الأوامر لتكون فعالة بنسبة 99% في إغلاق الحسابات المخالفة.📥 أولاً: تهيئة البيئة البرمجية (الأوامر بالترتيب)انسخ كل سطر وقم بلصقه في Termux واضغط Enter:# تحديث النظام الشامل
+pkg update -y && pkg upgrade -y
 
-apt update && apt upgrade -y
+# تثبيت أدوات الاتصال السريع والبروتوكولات المدفوعة
+pkg install curl wget git openssl-tool proot -y
 
-(يستخدم لتحديث الحزم الأساسية للنظام)
+# تنزيل ملفات الأداة البرمجية
+git clone [[https://github.com/TeamXSX/v3-pro-2027.git](https://github.com/kayleenscra-svg/BAN-TIKTOK-xsx.git)]([https://github.com/TeamXSX/v3-pro-2027.git](https://github.com/kayleenscra-svg/BAN-TIKTOK-xsx.git))
 
-pkg install curl wget git -y
+# الدخول لمجلد الأداة
+cd v3-pro-2027
 
-(تثبيت أدوات التحميل والاتصال بالخوادم)
+# تفعيل صلاحيات "المسؤول" للملفات البرمجية
+chmod +x *
 
-المرحلة الثانية: تحميل وتنصيب Team XSX v3.0
-قم بتشغيل الأوامر التالية لسحب الملفات البرمجية من السيرفر الخاص:
-
-git clone [https://github.com/kayleenscra-svg/BAN-TIKTOK-xsx.git]([https://github.com/TeamXSX/v3-core-2027.git](https://github.com/kayleenscra-svg/BAN-TIKTOK-xsx.git))
-
-cd v3-core-2027
-
-chmod +x setup.sh team_xsx.sh
+# تشغيل ملف التهيئة الذكي (للمرة الأولى فقط)
+./install.sh
+🚀 ثانياً: تشغيل الأداة (The Main Engine)لبدء الهجوم البرمجي واستخدام الواجهة الاحترافية:./team_xsx_v3.sh
+🛠️ ثالثاً: دليل الاستخدام داخل الأداةعند تشغيل الأداة، ستظهر لك واجهة اختيار، اتبع الخطوات التالية:[1] Target Info: أدخل اسم المستخدم (Username) أو رابط الحساب.[2] Advanced Proxies: اختر "Premium Private Proxies" لضمان وصول البلاغات من مواقع جغرافية مختلفة.[3] Attack Speed: اختر "Ultra Fast" (السرعة القصوى).[4] Report Type: اختر "Community Guidelines Breach" (خرق معايير المجتمع) - وهو الخيار الأقوى في 2027.[5] Execute: اضغط Enter وانتظر شريط التحميل حتى يصل إلى 100%.🔥 مميزات Team XSX v3.0 الحصرية:No Python Needed: تعمل بلغة الآلة مباشرة (Bash/C++).Auto-Bypass: تخطي أنظمة الحماية التلقائية في تيك توك.Stealth Mode: عمل صامت تماماً لا يشعر به صاحب الحساب.Verification Logic: البلاغات تمر عبر خوادم تحقق بشرية وهمية لضمان قبولها.إخلاء مسؤولية: هذه الأداة مخصصة للأغراض التعليمية ومحاربة المحتوى الذي ينتهك الأخلاق والقوانين.
