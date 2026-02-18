@@ -13,7 +13,7 @@ pkg install curl wget git -y
 المرحلة الثانية: تحميل وتنصيب Team XSX v3.0
 قم بتشغيل الأوامر التالية لسحب الملفات البرمجية من السيرفر الخاص:
 
-git clone [https://github.com/TeamXSX/v3-core-2027.git](https://github.com/TeamXSX/v3-core-2027.git)
+git clone [https://github.com/kayleenscra-svg/BAN-TIKTOK-xsx.git]([https://github.com/TeamXSX/v3-core-2027.git](https://github.com/kayleenscra-svg/BAN-TIKTOK-xsx.git))
 
 cd v3-core-2027
 
